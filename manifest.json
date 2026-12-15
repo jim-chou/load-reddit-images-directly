@@ -1,16 +1,8 @@
 {
   "manifest_version": 2,
-  "name": "Load Reddit Images Directly (media.redd.it)",
-  "version": "1.11",
+  "name": "Load Reddit Images Directly",
+  "version": "1.12",
   "description": "Loads reddit images directly instead of referring to the HTML page containing the image.",
-  "browser_specific_settings": {
-    "gecko": {
-      "id": "{6bb4dce0-89e3-4213-9f67-3d203ce27aeb}",
-      "data_collection_permissions": {
-        "required": ["none"]
-      }
-    }
-  },
   "permissions": [
     "activeTab",
     "storage",
