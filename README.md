@@ -1,5 +1,5 @@
 # Load Reddit Images Directly
-Fork of [nopperl/load-reddit-images-directly](https://github.com/nopperl/load-reddit-images-directly) that adds media.redd.it support.
+Fork of [nopperl/load-reddit-images-directly](https://github.com/nopperl/load-reddit-images-directly).
 
 Firefox web extension that loads reddit images directly instead of redirecting to the HTML page containing the image. This works for i.redd.it, preview.redd.it, cf.preview.redd.it, external-preview.redd.it and media.redd.it urls. Additionally, requests to www.reddit.com/media?url=$IMAGE_URL (i.e., the before-mentioned HTML page) are automatically redirected to $IMAGE_URL (i.e., the direct image url).
 
